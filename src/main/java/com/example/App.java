@@ -35,6 +35,8 @@ public class App {
             page.getByPlaceholder("●").nth(1).fill("");
             page.getByPlaceholder("●").first().fill("");
 
+            // test comment
+
             Thread.sleep(2000);
             browser.close();
         }
